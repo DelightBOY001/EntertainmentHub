@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Entertainment Hub | Discover Your Next Binge</title>
+    <title>Entertainment Hub | Home</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -11,78 +11,21 @@
         <div class="logo">Entertainment<span class="accent">Hub</span></div>
         <nav aria-label="Main Navigation">
             <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#preferences">Genres</a></li>
+                <li><a href="index.html" class="accent">Home</a></li>
+                <li><a href="explore.html">Explore</a></li>
             </ul>
         </nav>
-        <div class="search-container">
-            <input type="search" id="searchInput" placeholder="Search by title or genre..." aria-label="Search content">
-        </div>
     </header>
 
     <main>
-        <section id="home" class="hero">
+        <section class="hero">
             <div class="hero-content">
-                <h1>Discover your next <span class="accent-orange">binge</span> based on genres!</h1>
-                <p>Select your favorite genres (multiple allowed), choose a content type (Anime, Movie, Web Series), and get personalized recommendations with descriptions and images.</p>
-                <a href="#preferences" class="btn btn-primary">Get Started</a>
-            </div>
-        </section>
-
-        <section id="preferences" class="preferences-section">
-            <div class="container">
-                <h2>1. Select Your Genres</h2>
-                <div class="checkbox-grid" id="genreContainer" aria-label="Genre selection">
-                    <label><input type="checkbox" value="Action"> Action</label>
-                    <label><input type="checkbox" value="Comedy"> Comedy</label>
-                    <label><input type="checkbox" value="Thriller"> Thriller</label>
-                    <label><input type="checkbox" value="Horror"> Horror</label>
-                    <label><input type="checkbox" value="Fantasy"> Fantasy</label>
-                    <label><input type="checkbox" value="Romance"> Romance</label>
-                    <label><input type="checkbox" value="Drama"> Drama</label>
-                    <label><input type="checkbox" value="Sci-Fi"> Sci-Fi</label>
-                    <label><input type="checkbox" value="Adventure"> Adventure</label>
-                </div>
-
-                <div class="content-type-section">
-                    <h2>2. Choose Content Type</h2>
-                    <div class="radio-group" id="typeContainer" aria-label="Content type selection">
-                        <label><input type="radio" name="contentType" value="Anime" checked> Anime</label>
-                        <label><input type="radio" name="contentType" value="Movie"> Movie</label>
-                        <label><input type="radio" name="contentType" value="Web Series"> Web Series</label>
-                        <label><input type="radio" name="contentType" value="All"> All Types</label>
-                    </div>
-                </div>
-
-                <button id="getRecommendationsBtn" class="btn btn-accent">Get Recommendations</button>
-            </div>
-        </section>
-
-        <section id="recommendations" class="recommendations-section">
-            <div class="container">
-                <h2>Your Recommendations</h2>
-                <div id="resultsGrid" class="results-grid" aria-live="polite">
-                    </div>
-                <div id="noResults" class="no-results hidden">
-                    <h3>No matches found!</h3>
-                    <p>Try selecting different genres or content types.</p>
-                </div>
+                <h1>Discover your next <span style="color: var(--color-6);">binge</span></h1>
+                <p>Select your favorite genres, choose a content type, and get personalized recommendations with descriptions and real posters.</p>
+                <a href="explore.html" class="btn btn-primary">Get Started</a>
             </div>
         </section>
     </main>
-
-    <dialog id="detailsModal" class="modal">
-        <div class="modal-content">
-            <button id="closeModalBtn" class="close-btn" aria-label="Close modal">&times;</button>
-            <img id="modalImg" src="" alt="Thumbnail">
-            <div class="modal-info">
-                <h3 id="modalTitle">Title</h3>
-                <p class="badges"><span id="modalType" class="badge type-badge">Type</span> <span id="modalRating" class="badge rating-badge">⭐ 0.0/10</span></p>
-                <p id="modalGenres" class="genres-list">Genres</p>
-                <p id="modalDesc" class="description">Description goes here...</p>
-            </div>
-        </div>
-    </dialog>
 
     <footer>
         <div class="container footer-content">
@@ -93,7 +36,5 @@
             </div>
         </div>
     </footer>
-
-    <script src="script.js"></script>
 </body>
 </html>

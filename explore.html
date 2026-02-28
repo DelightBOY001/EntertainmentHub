@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore | Entertainment Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">Entertainment<span class="accent">Hub</span></div>
+        <nav aria-label="Main Navigation">
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="explore.html" class="accent">Explore</a></li>
+            </ul>
+        </nav>
+        <div class="search-container">
+            <input type="search" id="searchInput" placeholder="Search by title or genre...">
+        </div>
+    </header>
+
+    <main>
+        <section class="preferences-section">
+            <div class="container">
+                <h2>1. Select Your Genres</h2>
+                <div class="checkbox-grid" id="genreContainer">
+                    <label><input type="checkbox" value="Action"> Action</label>
+                    <label><input type="checkbox" value="Comedy"> Comedy</label>
+                    <label><input type="checkbox" value="Thriller"> Thriller</label>
+                    <label><input type="checkbox" value="Horror"> Horror</label>
+                    <label><input type="checkbox" value="Fantasy"> Fantasy</label>
+                    <label><input type="checkbox" value="Romance"> Romance</label>
+                    <label><input type="checkbox" value="Drama"> Drama</label>
+                    <label><input type="checkbox" value="Sci-Fi"> Sci-Fi</label>
+                    <label><input type="checkbox" value="Adventure"> Adventure</label>
+                </div>
+
+                <div class="content-type-section">
+                    <h2>2. Choose Content Type</h2>
+                    <div class="radio-group" id="typeContainer">
+                        <label><input type="radio" name="contentType" value="All" checked> All Types</label>
+                        <label><input type="radio" name="contentType" value="Anime"> Anime</label>
+                        <label><input type="radio" name="contentType" value="Movie"> Movie</label>
+                        <label><input type="radio" name="contentType" value="Web Series"> Web Series</label>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="recommendations-section">
+            <div class="container">
+                <h2>Results</h2>
+                <div id="resultsGrid" class="results-grid">
+                    </div>
+                <div id="noResults" class="no-results hidden" style="text-align: center; padding: 3rem; background: var(--bg-main); border: 1px dashed var(--color-4); border-radius: var(--border-radius-md);">
+                    <h3 style="color: var(--color-5);">No matches found!</h3>
+                    <p style="color: var(--text-muted);">Try selecting different genres or clearing your search.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
